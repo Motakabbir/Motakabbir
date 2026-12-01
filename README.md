@@ -384,8 +384,8 @@ Zero-Trust Patterns    ████████████████░░░
 <td width="40%" valign="top">
 
 ### ⚡ Latest Activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+<!--RECENT_ACTIVITY:start-->
+<!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Motakabbir&theme=tokyonight&utcOffset=6" alt="Productive time"/>
