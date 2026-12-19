@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/Argus](https://github.com/Motakabbir/Argus) from [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br>
-2. 🔱 Forked [Motakabbir/Decepticon](https://github.com/Motakabbir/Decepticon) from [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br>
-3. 🔱 Forked [Motakabbir/ARTEX](https://github.com/Motakabbir/ARTEX) from [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)<br>
-4. 🔱 Forked [Motakabbir/OpenMausBot](https://github.com/Motakabbir/OpenMausBot) from [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)<br>
-5. 🔱 Forked [Motakabbir/hyperframes](https://github.com/Motakabbir/hyperframes) from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>
+1. 🔱 Forked [Motakabbir/paperclip](https://github.com/Motakabbir/paperclip) from [paperclipai/paperclip](https://github.com/paperclipai/paperclip)<br>
+2. 🔱 Forked [Motakabbir/reverse-skill](https://github.com/Motakabbir/reverse-skill) from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)<br>
+3. 🔱 Forked [Motakabbir/Argus](https://github.com/Motakabbir/Argus) from [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br>
+4. 🔱 Forked [Motakabbir/Decepticon](https://github.com/Motakabbir/Decepticon) from [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br>
+5. 🔱 Forked [Motakabbir/ARTEX](https://github.com/Motakabbir/ARTEX) from [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
