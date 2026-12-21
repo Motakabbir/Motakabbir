@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/100x-engineer-skill](https://github.com/Motakabbir/100x-engineer-skill) from [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>
-2. 🔱 Forked [Motakabbir/smslink](https://github.com/Motakabbir/smslink) from [beingniloy/smslink](https://github.com/beingniloy/smslink)<br>
-3. 🔱 Forked [Motakabbir/API-mega-list](https://github.com/Motakabbir/API-mega-list) from [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list)<br>
-4. 🔱 Forked [Motakabbir/humanizer](https://github.com/Motakabbir/humanizer) from [blader/humanizer](https://github.com/blader/humanizer)<br>
-5. 🔱 Forked [Motakabbir/paperclip](https://github.com/Motakabbir/paperclip) from [paperclipai/paperclip](https://github.com/paperclipai/paperclip)<br>
+1. 🔱 Forked [Motakabbir/deep-eye](https://github.com/Motakabbir/deep-eye) from [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye)<br>
+2. 🔱 Forked [Motakabbir/mirotalk](https://github.com/Motakabbir/mirotalk) from [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk)<br>
+3. 🔱 Forked [Motakabbir/rea-video](https://github.com/Motakabbir/rea-video) from [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)<br>
+4. 🔱 Forked [Motakabbir/social-media-scraping-apis](https://github.com/Motakabbir/social-media-scraping-apis) from [cporter202/social-media-scraping-apis](https://github.com/cporter202/social-media-scraping-apis)<br>
+5. 🔱 Forked [Motakabbir/100x-engineer-skill](https://github.com/Motakabbir/100x-engineer-skill) from [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
