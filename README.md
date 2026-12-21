@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/smslink](https://github.com/Motakabbir/smslink) from [beingniloy/smslink](https://github.com/beingniloy/smslink)<br>
-2. 🔱 Forked [Motakabbir/API-mega-list](https://github.com/Motakabbir/API-mega-list) from [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list)<br>
-3. 🔱 Forked [Motakabbir/humanizer](https://github.com/Motakabbir/humanizer) from [blader/humanizer](https://github.com/blader/humanizer)<br>
-4. 🔱 Forked [Motakabbir/paperclip](https://github.com/Motakabbir/paperclip) from [paperclipai/paperclip](https://github.com/paperclipai/paperclip)<br>
-5. 🔱 Forked [Motakabbir/reverse-skill](https://github.com/Motakabbir/reverse-skill) from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)<br>
+1. 🔱 Forked [Motakabbir/100x-engineer-skill](https://github.com/Motakabbir/100x-engineer-skill) from [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>
+2. 🔱 Forked [Motakabbir/smslink](https://github.com/Motakabbir/smslink) from [beingniloy/smslink](https://github.com/beingniloy/smslink)<br>
+3. 🔱 Forked [Motakabbir/API-mega-list](https://github.com/Motakabbir/API-mega-list) from [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list)<br>
+4. 🔱 Forked [Motakabbir/humanizer](https://github.com/Motakabbir/humanizer) from [blader/humanizer](https://github.com/blader/humanizer)<br>
+5. 🔱 Forked [Motakabbir/paperclip](https://github.com/Motakabbir/paperclip) from [paperclipai/paperclip](https://github.com/paperclipai/paperclip)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
