@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/deep-eye](https://github.com/Motakabbir/deep-eye) from [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye)<br>
-2. 🔱 Forked [Motakabbir/mirotalk](https://github.com/Motakabbir/mirotalk) from [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk)<br>
-3. 🔱 Forked [Motakabbir/rea-video](https://github.com/Motakabbir/rea-video) from [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)<br>
-4. 🔱 Forked [Motakabbir/social-media-scraping-apis](https://github.com/Motakabbir/social-media-scraping-apis) from [cporter202/social-media-scraping-apis](https://github.com/cporter202/social-media-scraping-apis)<br>
-5. 🔱 Forked [Motakabbir/100x-engineer-skill](https://github.com/Motakabbir/100x-engineer-skill) from [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>
+1. 🔱 Forked [Motakabbir/generative-ai-arbitrage](https://github.com/Motakabbir/generative-ai-arbitrage) from [cporter202/generative-ai-arbitrage](https://github.com/cporter202/generative-ai-arbitrage)<br>
+2. 🔱 Forked [Motakabbir/gitilla](https://github.com/Motakabbir/gitilla) from [gitilla/gitilla](https://github.com/gitilla/gitilla)<br>
+3. 🔱 Forked [Motakabbir/optimizerDuck](https://github.com/Motakabbir/optimizerDuck) from [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)<br>
+4. 🔱 Forked [Motakabbir/awesome-llm-apps](https://github.com/Motakabbir/awesome-llm-apps) from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
+5. 🔱 Forked [Motakabbir/unslop-anything](https://github.com/Motakabbir/unslop-anything) from [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
