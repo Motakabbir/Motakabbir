@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/generative-ai-arbitrage](https://github.com/Motakabbir/generative-ai-arbitrage) from [cporter202/generative-ai-arbitrage](https://github.com/cporter202/generative-ai-arbitrage)<br>
-2. 🔱 Forked [Motakabbir/gitilla](https://github.com/Motakabbir/gitilla) from [gitilla/gitilla](https://github.com/gitilla/gitilla)<br>
-3. 🔱 Forked [Motakabbir/optimizerDuck](https://github.com/Motakabbir/optimizerDuck) from [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)<br>
-4. 🔱 Forked [Motakabbir/awesome-llm-apps](https://github.com/Motakabbir/awesome-llm-apps) from [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)<br>
-5. 🔱 Forked [Motakabbir/unslop-anything](https://github.com/Motakabbir/unslop-anything) from [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)<br>
+1. 🔱 Forked [Motakabbir/hatamoto](https://github.com/Motakabbir/hatamoto) from [Zen-Labs-Corp/hatamoto](https://github.com/Zen-Labs-Corp/hatamoto)<br>
+2. 🔱 Forked [Motakabbir/software-income-playbooks](https://github.com/Motakabbir/software-income-playbooks) from [cporter202/software-income-playbooks](https://github.com/cporter202/software-income-playbooks)<br>
+3. 🔱 Forked [Motakabbir/generative-ai-arbitrage](https://github.com/Motakabbir/generative-ai-arbitrage) from [cporter202/generative-ai-arbitrage](https://github.com/cporter202/generative-ai-arbitrage)<br>
+4. 🔱 Forked [Motakabbir/gitilla](https://github.com/Motakabbir/gitilla) from [gitilla/gitilla](https://github.com/gitilla/gitilla)<br>
+5. 🔱 Forked [Motakabbir/optimizerDuck](https://github.com/Motakabbir/optimizerDuck) from [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
