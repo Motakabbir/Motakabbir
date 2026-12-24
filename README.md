@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/frame-rust](https://github.com/Motakabbir/frame-rust) from [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust)<br>
-2. 🔱 Forked [Motakabbir/hatamoto](https://github.com/Motakabbir/hatamoto) from [Zen-Labs-Corp/hatamoto](https://github.com/Zen-Labs-Corp/hatamoto)<br>
-3. 🔱 Forked [Motakabbir/software-income-playbooks](https://github.com/Motakabbir/software-income-playbooks) from [cporter202/software-income-playbooks](https://github.com/cporter202/software-income-playbooks)<br>
-4. 🔱 Forked [Motakabbir/generative-ai-arbitrage](https://github.com/Motakabbir/generative-ai-arbitrage) from [cporter202/generative-ai-arbitrage](https://github.com/cporter202/generative-ai-arbitrage)<br>
-5. 🔱 Forked [Motakabbir/gitilla](https://github.com/Motakabbir/gitilla) from [gitilla/gitilla](https://github.com/gitilla/gitilla)<br>
+1. 🔱 Forked [Motakabbir/all-uncensored-ai](https://github.com/Motakabbir/all-uncensored-ai) from [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)<br>
+2. 🔱 Forked [Motakabbir/heretic](https://github.com/Motakabbir/heretic) from [p-e-w/heretic](https://github.com/p-e-w/heretic)<br>
+3. 🔱 Forked [Motakabbir/ACE-Step-1.5](https://github.com/Motakabbir/ACE-Step-1.5) from [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)<br>
+4. 🔱 Forked [Motakabbir/deepseek-harness](https://github.com/Motakabbir/deepseek-harness) from [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>
+5. 🔱 Forked [Motakabbir/voicebox](https://github.com/Motakabbir/voicebox) from [jamiepine/voicebox](https://github.com/jamiepine/voicebox)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
