@@ -385,11 +385,11 @@ Zero-Trust Patterns    ████████████████░░░
 
 ### ⚡ Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Motakabbir/kaggle-cli](https://github.com/Motakabbir/kaggle-cli) from [Kaggle/kaggle-cli](https://github.com/Kaggle/kaggle-cli)<br>
-2. 🔱 Forked [Motakabbir/freellmapi](https://github.com/Motakabbir/freellmapi) from [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)<br>
-3. 🔱 Forked [Motakabbir/robin](https://github.com/Motakabbir/robin) from [apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin)<br>
-4. 🔱 Forked [Motakabbir/Z-E-U-S](https://github.com/Motakabbir/Z-E-U-S) from [panel-zeus/Z-E-U-S](https://github.com/panel-zeus/Z-E-U-S)<br>
-5. 🔱 Forked [Motakabbir/all-uncensored-ai](https://github.com/Motakabbir/all-uncensored-ai) from [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)<br>
+1. 🔱 Forked [Motakabbir/ShadowLab](https://github.com/Motakabbir/ShadowLab) from [msalihberk/ShadowLab](https://github.com/msalihberk/ShadowLab)<br>
+2. 🔱 Forked [Motakabbir/sigma](https://github.com/Motakabbir/sigma) from [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)<br>
+3. 🔱 Forked [Motakabbir/web-check](https://github.com/Motakabbir/web-check) from [lissy93/web-check](https://github.com/lissy93/web-check)<br>
+4. 🔱 Forked [Motakabbir/PayloadsAllTheThings](https://github.com/Motakabbir/PayloadsAllTheThings) from [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)<br>
+5. 🔱 Forked [Motakabbir/trufflehog](https://github.com/Motakabbir/trufflehog) from [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)<br>
 <!--RECENT_ACTIVITY:end-->
 > Auto-updated via GitHub Actions (`RECENT_ACTIVITY_TOKEN`)
 
